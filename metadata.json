@@ -1,0 +1,8 @@
+{
+  "name": "Classroom Valentine Cards Generator",
+  "description": "Create custom multi-up classroom Valentine cards with classmate names, fun puns, dashed trim lines, and 100% vector PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
