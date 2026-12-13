@@ -987,8 +987,8 @@ export function ValentineCanvas({
                 const textLeft = frameX + cardPadX;
                 const textRight = frameX + frameW - cardPadX;
                 const labelFontSize = isFourUp ? 11 : 9.5;
-                const toLineStartX = textLeft + (isFourUp ? 24 : 20);
-                const fromLineStartX = textLeft + (isFourUp ? 37 : 31);
+                const nameLineStartX = textLeft + (isFourUp ? 38 : 32);
+                const nameLineCenterX = (nameLineStartX + textRight) / 2;
 
                 const displayTo = recipient ? clampName(recipient, 26) : '';
                 const toNameFontSize =
@@ -1164,22 +1164,23 @@ export function ValentineCanvas({
                     </text>
                     {displayTo ? (
                       <text
-                        x={toLineStartX + 4}
+                        x={nameLineCenterX}
                         y={toY}
                         fill={palette.nameFill}
                         fontFamily={palette.bodyFont}
                         fontSize={toNameFontSize}
                         fontWeight={700}
+                        textAnchor="middle"
                         dominantBaseline="alphabetic"
                       >
                         {displayTo}
                       </text>
                     ) : null}
                     <line
-                      x1={toLineStartX}
-                      y1={toY + 3.5}
+                      x1={nameLineStartX}
+                      y1={toY + 4}
                       x2={textRight}
-                      y2={toY + 3.5}
+                      y2={toY + 4}
                       stroke={palette.ruleStroke}
                       strokeWidth={0.75}
                       strokeDasharray={displayTo ? undefined : '2 2.5'}
@@ -1199,22 +1200,23 @@ export function ValentineCanvas({
                     </text>
                     {trimmedFrom ? (
                       <text
-                        x={fromLineStartX + 4}
+                        x={nameLineCenterX}
                         y={fromY}
                         fill={palette.nameFill}
                         fontFamily={palette.bodyFont}
                         fontSize={fromNameFontSize}
                         fontWeight={700}
+                        textAnchor="middle"
                         dominantBaseline="alphabetic"
                       >
                         {trimmedFrom}
                       </text>
                     ) : null}
                     <line
-                      x1={fromLineStartX}
-                      y1={fromY + 3.5}
+                      x1={nameLineStartX}
+                      y1={fromY + 4}
                       x2={textRight}
-                      y2={fromY + 3.5}
+                      y2={fromY + 4}
                       stroke={palette.ruleStroke}
                       strokeWidth={0.75}
                       strokeDasharray={trimmedFrom ? undefined : '2 2.5'}
