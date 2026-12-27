@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Classroom Valentine Cards Generator
 
 Create personalized, cut-ready classroom Valentine card sheets in seconds right from your browser—no design software required. **Classroom Valentine Cards Generator** lets you add your child's name, pick a kid-friendly Valentine pun or write a custom message, paste up to 24 classmate names, switch between **4-up** and **6-up** layouts, and export a single multi-page 100% vector PDF with crisp dashed trim lines.
